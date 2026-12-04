@@ -1,0 +1,4 @@
+,Majority-class guess,Logistic regression
+accuracy,0.435,1.0
+balanced_accuracy,0.333,1.0
+macro_f1,0.202,1.0
